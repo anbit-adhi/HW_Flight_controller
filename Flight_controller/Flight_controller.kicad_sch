@@ -1,0 +1,203 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "43331ecd-836d-4079-92c7-dfa1740a701f")
+	(paper "A4")
+	(title_block
+		(title "Falco FC V1")
+		(date "2026-12-15")
+		(rev "A")
+	)
+	(lib_symbols)
+	(sheet
+		(at 100.33 49.53)
+		(size 31.75 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "27c04a26-40cc-40f5-a6a9-6ce8ab0f864a")
+		(property "Sheetname" "MCU_USB"
+			(at 100.33 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 100.33 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Flight_controller"
+				(path "/43331ecd-836d-4079-92c7-dfa1740a701f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 158.75 76.2)
+		(size 35.56 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "e6715e93-9b3d-4d7e-b2e8-c5ca14926933")
+		(property "Sheetname" "Sensor"
+			(at 158.75 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor.kicad_sch"
+			(at 158.75 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Flight_controller"
+				(path "/43331ecd-836d-4079-92c7-dfa1740a701f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 121.92)
+		(size 27.94 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "ed07b391-abc5-4f8c-91b6-1c59ffd0ff63")
+		(property "Sheetname" "IO"
+			(at 109.22 121.2084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IO.kicad_sch"
+			(at 109.22 161.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Flight_controller"
+				(path "/43331ecd-836d-4079-92c7-dfa1740a701f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 77.47)
+		(size 33.02 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "fc64f1bc-e0e4-43cf-8cb3-f3ac092d7c8d")
+		(property "Sheetname" "power"
+			(at 30.48 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 30.48 113.6146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Flight_controller"
+				(path "/43331ecd-836d-4079-92c7-dfa1740a701f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
