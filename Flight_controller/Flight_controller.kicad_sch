@@ -11,8 +11,8 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 100.33 49.53)
-		(size 31.75 45.72)
+		(at 118.11 25.4)
+		(size 33.02 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -27,7 +27,7 @@
 		)
 		(uuid "27c04a26-40cc-40f5-a6a9-6ce8ab0f864a")
 		(property "Sheetname" "MCU_USB"
-			(at 100.33 48.8184 0)
+			(at 118.11 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38,7 +38,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
-			(at 100.33 95.8346 0)
+			(at 118.11 61.5446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -57,8 +57,8 @@
 		)
 	)
 	(sheet
-		(at 157.48 53.34)
-		(size 35.56 39.37)
+		(at 115.57 113.03)
+		(size 33.02 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -73,7 +73,7 @@
 		)
 		(uuid "e6715e93-9b3d-4d7e-b2e8-c5ca14926933")
 		(property "Sheetname" "Sensor"
-			(at 157.48 52.6284 0)
+			(at 115.57 112.3184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -84,7 +84,7 @@
 			)
 		)
 		(property "Sheetfile" "Sensor.kicad_sch"
-			(at 157.48 93.2946 0)
+			(at 115.57 149.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -103,8 +103,8 @@
 		)
 	)
 	(sheet
-		(at 220.98 53.34)
-		(size 27.94 39.37)
+		(at 190.5 73.66)
+		(size 33.02 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -119,7 +119,7 @@
 		)
 		(uuid "ed07b391-abc5-4f8c-91b6-1c59ffd0ff63")
 		(property "Sheetname" "IO"
-			(at 220.98 52.6284 0)
+			(at 190.5 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -130,7 +130,7 @@
 			)
 		)
 		(property "Sheetfile" "IO.kicad_sch"
-			(at 220.98 93.2946 0)
+			(at 190.5 109.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
